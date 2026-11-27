@@ -1,0 +1,11 @@
+{
+  "name": "custom-claude-code-themes",
+  "owner": { "name": "khan-shayan9" },
+  "plugins": [
+    {
+      "name": "custom-themes",
+      "source": "./",
+      "description": "Ten dark themes for the Claude desktop app, switched with /custom-theme"
+    }
+  ]
+}
