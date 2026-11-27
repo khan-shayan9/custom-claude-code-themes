@@ -53,3 +53,7 @@ Add an entry to `THEMES` in `hooks/register.ts`: a label, five accent colors (ac
 ## Credits
 
 Several palettes are adaptations of the color schemes they are named after, which belong to their respective authors. The `make-colors` helper files in `hooks/` come with Claude Code.
+
+## License
+
+[MIT](LICENSE). The license does not cover `hooks/make-colors.js` and `hooks/make-colors.d.ts`, which come with Claude Code and remain under their owner's terms.
