@@ -129,11 +129,7 @@ export const register: Register = on => {
     const saved = (await $.store.get('theme')) ?? 'midnight'
 
     if (isTheme(saved)) {
-      const set = await $.theme.set({ colors: THEMES[saved].theme })
-
-      if (!set.isDrawn) {
-        $.ui.status(set.reason)
-      }
+      await $.theme.set({ colors: THEMES[saved].theme })
     }
 
     return next(e)
